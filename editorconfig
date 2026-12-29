@@ -1,0 +1,16 @@
+# ~/.editorconfig: default indentation for projects without their own file.
+# Line endings and trailing spaces are left alone on purpose, so opening
+# someone else's project doesn't fill the diff with whitespace changes.
+root = true
+
+[*]
+indent_style = space
+indent_size = 4
+
+[*.{html,css,scss,js,jsx,ts,tsx,json,yml,yaml,rb,sh,zsh,vim}]
+indent_size = 2
+
+[{Makefile,*.mk,*.go}]
+indent_style = tab
+indent_size = tab
+tab_width = 4
