@@ -1,0 +1,22 @@
+{
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "files.autoSave": "afterDelay",
+    "files.insertFinalNewline": true,
+    "editor.tabSize": 4,
+    "editor.renderWhitespace": "trailing",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/.build": true,
+        "**/DerivedData": true,
+        "**/.aws-sam": true
+    },
+    "[html]": { "editor.tabSize": 2 },
+    "[css]": { "editor.tabSize": 2 },
+    "[javascript]": { "editor.tabSize": 2 },
+    "[typescript]": { "editor.tabSize": 2 },
+    "[json]": { "editor.tabSize": 2 },
+    "[jsonc]": { "editor.tabSize": 2 },
+    "[yaml]": { "editor.tabSize": 2 },
+    "[shellscript]": { "editor.tabSize": 2 }
+}
