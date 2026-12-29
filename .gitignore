@@ -1,0 +1,18 @@
+.DS_Store
+.claude/settings.local.json
+
+# Private files that should never be published
+.zshrc.local
+zshrc.local
+.env*
+*.pem
+*.key
+id_*
+.aws/
+.netrc
+.npmrc
+.zsh_history
+.viminfo
+
+# Backups made by terminal-setup.sh, which can contain private settings
+.dotfiles-backup-*/
