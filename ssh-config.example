@@ -1,0 +1,19 @@
+# Example ~/.ssh/config. Never publish your real one.
+
+Host github.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
+  AddKeysToAgent yes
+  UseKeychain yes
+
+# Example server. Copy it, then connect with: ssh myserver
+# Host myserver
+#   HostName server.example.com
+#   User yourname
+
+# Defaults for every host. Keep this block last: earlier settings win.
+Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  ServerAliveInterval 60
