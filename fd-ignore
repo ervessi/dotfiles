@@ -1,0 +1,11 @@
+# ~/.config/fd/ignore: folders and files that fd always skips.
+# This also applies to Ctrl-T in the terminal and Space f in Vim.
+# To search everything anyway: fd --no-ignore
+.git/
+node_modules/
+.build/
+DerivedData/
+.aws-sam/
+.venv/
+__pycache__/
+.DS_Store
